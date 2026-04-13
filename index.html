@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hoang The Luong | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar" id="topbar">
+      <a class="brand" href="#home">Hoang The Luong</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow">Hello, I'm</p>
+          <h1>Data-driven web design powered by mathematics.</h1>
+          <p class="hero-text">Sophomore at UMass Dartmouth majoring in Mathematics with a concentration in Applied Statistics.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">See Work</a>
+            <a class="btn btn-secondary" href="#contact">Get in Touch</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <div class="profile-card">
+            <span class="status-dot"></span>
+            <h2>I'm Hoang The Luong</h2>
+            <p>Sophomore at University of Massachusetts Dartmouth studying Mathematics with a concentration in Applied Statistics.</p>
+            <div class="stats-row">
+              <div>
+                <strong>UMass</strong>
+                <span>Dartmouth</span>
+              </div>
+              <div>
+                <strong>Applied</strong>
+                <span>Statistics</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section about" id="about">
+        <div class="section-intro">
+          <span>About</span>
+          <h2>Studying mathematics and building data-informed web experiences.</h2>
+        </div>
+        <div class="about-grid">
+          <div class="glass-card">
+            <h3>Who I am</h3>
+            <p>I'm a sophomore at UMass Dartmouth, majoring in Mathematics with a concentration in Applied Statistics. I enjoy using math and data to create meaningful digital solutions.</p>
+          </div>
+          <div class="glass-card">
+            <h3>What I do</h3>
+            <ul>
+              <li>Statistical analysis and data visualization</li>
+              <li>Mathematics-driven problem solving</li>
+              <li>Responsive and accessible web pages</li>
+              <li>Portfolio projects with real-world insights</li>
+            </ul>
+          </div>
+          <div class="glass-card stats-card">
+            <div>
+              <span>Freelance</span>
+              <strong>Remote</strong>
+            </div>
+            <div>
+              <span>Projects</span>
+              <strong>30+</strong>
+            </div>
+            <div>
+              <span>Focus</span>
+              <strong>React / Next.js</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section skills" id="skills">
+        <div class="section-intro">
+          <span>Skills</span>
+          <h2>Tools and technologies I use every day.</h2>
+        </div>
+        <div class="skill-grid">
+          <div class="skill-pill">HTML</div>
+          <div class="skill-pill">CSS</div>
+          <div class="skill-pill">JavaScript</div>
+          <div class="skill-pill">React</div>
+          <div class="skill-pill">Next.js</div>
+          <div class="skill-pill">TypeScript</div>
+          <div class="skill-pill">Figma</div>
+          <div class="skill-pill">Tailwind</div>
+        </div>
+      </section>
+
+      <section class="section projects" id="projects">
+        <div class="section-intro">
+          <span>Projects</span>
+          <h2>Selected work that combines design, motion, and modern web architecture.</h2>
+        </div>
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="project-meta">Brand Application</div>
+            <h3>LaunchPad</h3>
+            <p>A marketing website with animated scroll transitions, custom graphics, and performance-first interactions.</p>
+          </article>
+          <article class="project-card">
+            <div class="project-meta">E-commerce UI</div>
+            <h3>ShopWave</h3>
+            <p>Modern storefront prototype with mobile-first navigation, product filters, and checkout flow polish.</p>
+          </article>
+          <article class="project-card">
+            <div class="project-meta">Dashboard</div>
+            <h3>Insight Flow</h3>
+            <p>A data dashboard UI built with reusable components, charts, and responsive panel layouts.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section contact" id="contact">
+        <div class="section-intro">
+          <span>Contact</span>
+          <h2>Let’s build something great together.</h2>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-card glass-card">
+            <h3>Say hi</h3>
+            <p>Feel free to reach out for freelance work, collaborations, or a quick hello.</p>
+            <div class="contact-links">
+              <a href="mailto:hello@example.com">hello@example.com</a>
+              <a href="https://github.com/" target="_blank" rel="noreferrer">GitHub</a>
+            </div>
+          </div>
+          <form class="contact-form glass-card">
+            <label>
+              Name
+              <input type="text" placeholder="Your name" />
+            </label>
+            <label>
+              Email
+              <input type="email" placeholder="you@example.com" />
+            </label>
+            <label>
+              Message
+              <textarea rows="4" placeholder="How can I help?"></textarea>
+            </label>
+            <button class="btn btn-primary" type="submit">Send message</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© 2026 Hoang The Luong. Built with clean design and modern HTML/CSS.</p>
+    </footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
