@@ -4,37 +4,24 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#04060d" />
-  <title>Hoang Luong | Backend &amp; Systems Engineer</title>
-  <meta name="description" content="Hoang Luong — UC Berkeley CS & Applied Math. Scalable, low-latency backend systems in Rust, Python, Go and TypeScript." />
+  <title>Hoang Luong | Software Engineer Intern</title>
+  <meta name="description" content="Hoang Luong — UC Berkeley CS & Applied Math, seeking Summer 2027 software engineering internships. Backend, frontend, iOS, AI/ML, security and quant work." />
+  <meta property="og:title" content="Hoang Luong | Software Engineer Intern" />
+  <meta property="og:description" content="UC Berkeley CS & Applied Math. Backend, frontend, iOS, AI/ML, security and quant." />
+  <meta property="og:type" content="website" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Be+Vietnam+Pro:wght@400;500;600;700;800;900&family=Dancing+Script:wght@700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
-  <script>
-    (function () {
-      var m = 'systems';
-      try { m = localStorage.getItem('mode') || 'systems'; } catch (e) {}
-      document.documentElement.dataset.mode = m === 'ai' ? 'ai' : 'systems';
-    })();
-  </script>
   <noscript><style>html.intro [data-layer] { opacity: 1 !important; }</style></noscript>
 </head>
 <body>
   <header class="topbar">
     <div class="topbar-inner">
       <a class="brand" href="#home" data-layer="Logo" aria-label="Hoang Luong, back to top">HOANG LUONG<span class="brand-dot"></span></a>
-      <nav class="nav-links" id="navLinks" aria-label="Main" data-layer="Nav">
-        <a href="#about">About</a>
-        <a href="#experience">Experience</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
-      </nav>
+      <nav class="nav-links" id="navLinks" aria-label="Main"></nav>
       <div class="topbar-actions">
-        <div class="seg" role="group" aria-label="Focus" data-layer="Mode">
-          <button type="button" data-set-mode="systems">Systems</button>
-          <button type="button" data-set-mode="ai">AI</button>
-        </div>
+        <div class="seg" id="trackToggle" role="group" aria-label="Track" data-layer="Track"></div>
         <a class="seg seg-link" href="https://github.com/luongthehoang200" target="_blank" rel="noopener noreferrer" data-layer="Links">GitHub</a>
         <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-label="Menu" data-layer="Menu">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 5h16M4 12h16M4 19h16"/></svg>
@@ -53,9 +40,8 @@
       </div>
 
       <div class="hero-grid">
-        <div class="hero-copy" data-swap>
-          <p class="eyebrow" data-layer="Eyebrow" data-only="systems">RUST · SCALABLE · LOW-LATENCY</p>
-          <p class="eyebrow" data-layer="Eyebrow" data-only="ai">RAG · LLMS · ML SYSTEMS</p>
+        <div class="hero-copy">
+          <p class="eyebrow" id="heroEyebrow" data-layer="Eyebrow">SWE · AI/ML · SECURITY · QUANT</p>
           <div class="name-wrap">
             <p class="greeting" data-layer="Greeting">Hi, I'm</p>
             <h1 class="hero-name" data-layer="Name">
@@ -64,74 +50,36 @@
               <span class="chrome" data-text="LUONG" aria-hidden="true">LUONG</span>
             </h1>
           </div>
-          <p class="role" data-layer="Role" data-only="systems">Backend × Systems</p>
-          <p class="role" data-layer="Role" data-only="ai">AI × Infrastructure</p>
-          <p class="hero-intro" data-layer="Intro" data-only="systems">CS &amp; Applied Math at UC Berkeley. I build scalable, low-latency backends: Rust services for blockchain transaction processing, and APIs that hold p95 under 300ms. Pick a path below to see my work.</p>
-          <p class="hero-intro" data-layer="Intro" data-only="ai">CS &amp; Applied Math at UC Berkeley. I build the infrastructure behind AI products: RAG pipelines, embedding workflows and LLM evaluation serving 1M+ monthly requests. Pick a path below to see my work.</p>
+          <p class="role" id="heroRole" data-layer="Role">Software Engineer Intern</p>
+          <p class="hero-intro" id="heroIntro" data-layer="Intro">CS &amp; Applied Math at UC Berkeley, looking for Summer 2027 software engineering internships. Pick the track that fits your team and the page will rebuild around it.</p>
           <a class="cta" href="#choose" data-layer="CTA">
-            Choose a path
+            Choose a track
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg>
           </a>
         </div>
 
-        <div class="hero-visual" data-swap>
-          <div class="term" data-layer="Portrait · Terminal" data-only="systems" aria-hidden="true">
+        <div class="hero-visual">
+          <div class="term" data-layer="Portrait · Terminal" aria-hidden="true">
             <div class="term-bar">
               <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
-              <span class="term-title">~/u2dpn — cargo</span>
+              <span class="term-title">~/hoang — zsh</span>
             </div>
-<pre class="term-body"><span class="c-mut">$</span> cargo build --release
-<span class="c-grn">   Compiling</span> tx-validator v0.4.2
-<span class="c-grn">   Compiling</span> state-engine v1.1.0
+<pre class="term-body"><span class="c-mut">$</span> whoami --verbose
+<span class="c-blu">→</span> role     <span class="c-grn">SWE Intern · Summer 2027</span>
+<span class="c-blu">→</span> school   <span class="c-grn">UC Berkeley · CS + Applied Math</span>
+<span class="c-blu">→</span> tracks   <span class="c-pur">swe · ai/ml · security · quant</span>
+<span class="c-mut">$</span> cargo run --release
 <span class="c-grn">    Finished</span> release [optimized]
-<span class="c-mut">$</span> ./bench --tx 100000
-<span class="c-blu">→</span> state      <span class="c-grn">deterministic ✓</span>
-<span class="c-blu">→</span> signatures <span class="c-grn">verified ✓</span>
-<span class="c-blu">→</span> latency    <span class="c-pur">low · stable</span>
-<span class="c-mut">$</span> <span class="caret"></span></pre>
-          </div>
-          <div class="term" data-layer="Portrait · Terminal" data-only="ai" aria-hidden="true">
-            <div class="term-bar">
-              <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
-              <span class="term-title">~/rag-service — python</span>
-            </div>
-<pre class="term-body"><span class="c-mut">$</span> python -m rag.refresh --docs 10000
-<span class="c-grn">  embedding</span> 10,000 docs   [██████████]
-<span class="c-grn">  indexed</span>   vector store  ✓
-<span class="c-mut">$</span> python -m rag.eval --prompts 500
-<span class="c-blu">→</span> grounding   <span class="c-grn">pass ✓</span>
-<span class="c-blu">→</span> consistency <span class="c-grn">pass ✓</span>
-<span class="c-blu">→</span> cache hit   <span class="c-pur">redis · warm</span>
-<span class="c-blu">→</span> p95         <span class="c-pur">&lt; 300ms</span>
+<span class="c-blu">→</span> p95      <span class="c-grn">&lt; 300ms ✓</span>
+<span class="c-blu">→</span> tests    <span class="c-grn">passing ✓</span>
 <span class="c-mut">$</span> <span class="caret"></span></pre>
           </div>
         </div>
 
-        <div class="stats" data-swap>
-          <div class="stat" data-layer="Stat · 5" data-only="systems">
-            <p class="stat-num">5</p>
-            <p class="stat-label">software engineering internships</p>
-          </div>
-          <div class="stat" data-layer="Stat · 1.2K+" data-only="systems">
-            <p class="stat-num">1.2K+</p>
-            <p class="stat-label">concurrent users at p95 under 300ms</p>
-          </div>
-          <div class="stat" data-layer="Stat · −35%" data-only="systems">
-            <p class="stat-num">−35%</p>
-            <p class="stat-label">p95 latency across 50K+ daily requests</p>
-          </div>
-          <div class="stat" data-layer="Stat · 1M+" data-only="ai">
-            <p class="stat-num">1M+</p>
-            <p class="stat-label">monthly AI requests metered at EY</p>
-          </div>
-          <div class="stat" data-layer="Stat · 10K+" data-only="ai">
-            <p class="stat-num">10K+</p>
-            <p class="stat-label">documents indexed for RAG retrieval</p>
-          </div>
-          <div class="stat" data-layer="Stat · 500+" data-only="ai">
-            <p class="stat-num">500+</p>
-            <p class="stat-label">test prompts in LLM evaluations</p>
-          </div>
+        <div class="stats" id="heroStats">
+          <div class="stat" data-layer="Stat · 5"><p class="stat-num">5</p><p class="stat-label">software engineering internships</p></div>
+          <div class="stat" data-layer="Stat · 1M+"><p class="stat-num">1M+</p><p class="stat-label">monthly AI requests through systems I built</p></div>
+          <div class="stat" data-layer="Stat · 450+"><p class="stat-num">450+</p><p class="stat-label">math tutoring sessions led</p></div>
           <p class="stats-note" data-layer="Stat · note">Numbers from systems I worked on directly.</p>
         </div>
       </div>
@@ -140,15 +88,15 @@
     <!-- ================= MARQUEE ================= -->
     <section class="marquee" aria-label="Focus areas" data-layer="Tech marquee">
       <div class="marquee-track" id="marqueeTrack">
-        <span>Rust<i></i></span>
-        <span>Low-Latency<i></i></span>
-        <span>Scalable<i></i></span>
+        <span>Backend<i></i></span>
+        <span>Frontend<i></i></span>
+        <span>iOS<i></i></span>
+        <span>AI / ML<i></i></span>
+        <span>Security<i></i></span>
+        <span>Quant<i></i></span>
         <span>Distributed<i></i></span>
-        <span>Blockchain<i></i></span>
-        <span>RAG<i></i></span>
-        <span>LLMs<i></i></span>
-        <span>FastAPI<i></i></span>
-        <span>Redis<i></i></span>
+        <span>Cloud<i></i></span>
+        <span>Rust<i></i></span>
       </div>
     </section>
 
@@ -156,318 +104,16 @@
     <section class="section" id="choose">
       <div class="container">
         <div class="section-head">
-          <p class="section-label" data-layer="02 / Choose a path">02 / Choose a path</p>
-          <h2 data-layer="02 / Choose a path title">Two ways to look at my work.</h2>
+          <p class="section-label" data-layer="02 / Choose a track">02 / Choose a track</p>
+          <h2 data-layer="02 / Choose a track title">What are you hiring for?</h2>
         </div>
-        <div class="choose-grid">
-          <button type="button" class="choice" data-set-mode="systems" style="--c:#34d399" data-layer="Choice · Backend &amp; Systems">
-            <span class="choice-glow" aria-hidden="true"></span>
-            <span class="choice-top">
-              <span class="choice-icon">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="6" rx="1.5"/><rect x="3" y="14" width="18" height="6" rx="1.5"/><path d="M7 7h.01M7 17h.01"/></svg>
-              </span>
-              <span class="choice-pill"><span class="when-on">✓ Viewing</span><span class="when-off">Systems</span></span>
-            </span>
-            <span class="choice-title mono">Backend &amp; Systems</span>
-            <span class="choice-text">Rust services, low-latency APIs and the infrastructure that keeps them up.</span>
-            <span class="choice-points">
-              <span>Rust · Go · Java</span>
-              <span>FastAPI · Redis · AWS</span>
-              <span>p95 &lt; 300ms</span>
-            </span>
-            <span class="choice-go">View this path <span aria-hidden="true">→</span></span>
-          </button>
-
-          <button type="button" class="choice" data-set-mode="ai" style="--c:#f472b6" data-layer="Choice · AI &amp; Data">
-            <span class="choice-glow" aria-hidden="true"></span>
-            <span class="choice-top">
-              <span class="choice-icon">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3"/></svg>
-              </span>
-              <span class="choice-pill"><span class="when-on">✓ Viewing</span><span class="when-off">AI</span></span>
-            </span>
-            <span class="choice-title mono">AI &amp; Data</span>
-            <span class="choice-text">RAG pipelines, LLM evaluation and ML models running in production.</span>
-            <span class="choice-points">
-              <span>RAG · Embeddings · MCP</span>
-              <span>Hugging Face · PyTorch</span>
-              <span>1M+ AI requests / mo</span>
-            </span>
-            <span class="choice-go">View this path <span aria-hidden="true">→</span></span>
-          </button>
-        </div>
-        <p class="choose-hint" data-layer="Choice hint">Switch paths any time, here or in the top bar.</p>
+        <div class="choose-grid" id="chooseGrid"></div>
+        <p class="choose-hint" id="chooseHint" data-layer="Choice hint">Pick one to see the experience, skills and projects that matter for that role.</p>
       </div>
     </section>
 
-    <!-- ================= ABOUT ================= -->
-    <section class="section" id="about">
-      <div class="container" data-swap>
-        <div class="section-head">
-          <p class="section-label" data-layer="03 / About">03 / About</p>
-          <h2 data-layer="03 / About title" data-only="systems">Systems that stay fast when traffic doesn't.</h2>
-          <h2 data-layer="03 / About title" data-only="ai">From retrieval to response, built to scale.</h2>
-        </div>
-        <div class="about-grid">
-          <div class="about-text">
-            <p data-layer="About paragraph 1">I'm Hoang, a Computer Science and Applied Mathematics student at UC Berkeley, graduating Spring 2028. I care about the parts of software people only notice when they break: latency, throughput, correctness and uptime.</p>
-            <p data-layer="About paragraph 2" data-only="systems">At U2U Network I wrote Rust smart contracts and services for blockchain transaction processing, which shipped in the U2DPN app. I've also built FastAPI + Redis backends for enterprise GenAI at EY and secured IAM APIs at a commercial bank.</p>
-            <p data-layer="About paragraph 2" data-only="ai">At EY I built the EYQ backend that meters 1M+ monthly AI requests and cut RAG latency by 35%. At Finbud AI I scaled a financial RAG assistant to 1,200+ concurrent users and automated embeddings for 10K+ documents.</p>
-          </div>
-          <div class="code-panel" data-layer="Code panel" data-only="systems">
-            <div class="term-bar">
-              <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
-              <span class="term-title">hoang.rs</span>
-            </div>
-<pre class="code-body"><span class="k">let</span> <span class="v">hoang</span> = <span class="t">Engineer</span> {
-    <span class="f">school</span>: <span class="s">"UC Berkeley — CS &amp; Applied Math"</span>,
-    <span class="f">grad</span>: <span class="s">"Spring 2028"</span>,
-    <span class="f">focus</span>: <span class="s">"Rust · scalable, low-latency backends"</span>,
-    <span class="f">stack</span>: <span class="s">"Rust, Go, Python, Java, TypeScript"</span>,
-    <span class="f">shipped</span>: <span class="s">"U2DPN on the App Store"</span>,
-    <span class="f">building</span>: <span class="s">"TradingLab"</span>,
-};</pre>
-          </div>
-          <div class="code-panel" data-layer="Code panel" data-only="ai">
-            <div class="term-bar">
-              <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
-              <span class="term-title">hoang.py</span>
-            </div>
-<pre class="code-body"><span class="v">hoang</span> = <span class="t">Engineer</span>(
-    <span class="f">school</span>=<span class="s">"UC Berkeley — CS &amp; Applied Math"</span>,
-    <span class="f">grad</span>=<span class="s">"Spring 2028"</span>,
-    <span class="f">focus</span>=<span class="s">"RAG, LLM infra, ML in production"</span>,
-    <span class="f">stack</span>=<span class="s">"Python, FastAPI, Redis, PyTorch"</span>,
-    <span class="f">scale</span>=<span class="s">"1M+ AI requests / month"</span>,
-    <span class="f">building</span>=<span class="s">"TradingLab AI advisor"</span>,
-)</pre>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= EXPERIENCE ================= -->
-    <section class="section canvas-grid" id="experience">
-      <div class="container">
-        <div class="section-head">
-          <p class="section-label" data-layer="04 / Experience">04 / Experience</p>
-          <h2 data-layer="04 / Experience title">Where I've shipped production code.</h2>
-        </div>
-
-        <ol class="timeline">
-          <li class="job" data-layer="Experience · Finbud AI">
-            <div class="job-meta"><span class="job-date">May 2026 – Aug 2026</span><span class="job-loc">Chicago, IL</span></div>
-            <article class="job-card">
-              <h3>Finbud AI</h3>
-              <p class="job-role">// Software Engineering Intern</p>
-              <ul class="job-bullets">
-                <li>Built scalable, low-latency backend services with FastAPI and Redis for a financial RAG assistant, supporting 1,200+ concurrent users at p95 latency under 300ms.</li>
-                <li>Automated embedding generation and refresh workflows for 10K+ financial documents, improving retrieval consistency for multilingual financial queries.</li>
-                <li>Evaluated HuggingFace-based LLM and GenAI workflows across 500+ test prompts for reasoning quality, retrieval grounding and response consistency.</li>
-              </ul>
-              <p class="metric"><span>&gt;</span> 1,200+ concurrent users · p95 &lt; 300ms</p>
-              <ul class="tags"><li>#FastAPI</li><li>#Redis</li><li>#RAG</li><li>#HuggingFace</li></ul>
-            </article>
-          </li>
-
-          <li class="job" data-layer="Experience · eSmart">
-            <div class="job-meta"><span class="job-date">Sep 2025 – Dec 2025</span><span class="job-loc">Saint Paul, MN</span></div>
-            <article class="job-card">
-              <h3>eSmart Solutions Agency</h3>
-              <p class="job-role">// Software Engineering Intern</p>
-              <ul class="job-bullets">
-                <li>Implemented Prometheus/Grafana dashboards and structured logging to track pipeline health and failures, cutting debugging time by 40%.</li>
-                <li>Optimized XGBoost and LightGBM models for ML-driven content scoring, improving weekly content processing throughput by 3x.</li>
-              </ul>
-              <p class="metric"><span>&gt;</span> 3x throughput · −40% debugging time</p>
-              <ul class="tags"><li>#Prometheus</li><li>#Grafana</li><li>#XGBoost</li><li>#LightGBM</li></ul>
-            </article>
-          </li>
-
-          <li class="job" data-layer="Experience · EY.ai">
-            <div class="job-meta"><span class="job-date">May 2025 – Aug 2025</span><span class="job-loc">Southeast Asia</span></div>
-            <article class="job-card">
-              <h3>Ernst &amp; Young (EY.ai)</h3>
-              <p class="job-role">// Software Engineering Intern</p>
-              <ul class="job-bullets">
-                <li>Developed Python and Airflow pipelines to ingest, validate and index 10K+ internal documents into EYQ retrieval workflows, reducing stale or missing data by 40%.</li>
-                <li>Engineered EYQ platform backend features with FastAPI, PostgreSQL and Redis: token metering and file quota services tracking 300K+ users and 1M+ monthly AI requests.</li>
-                <li>Optimized LLM and RAG request pipelines with async Python, Redis caching and connection pooling, cutting p95 latency by 35% across 50K+ daily requests.</li>
-              </ul>
-              <p class="metric"><span>&gt;</span> 300K+ users · 1M+ AI requests/mo · −35% p95</p>
-              <ul class="tags"><li>#Python</li><li>#FastAPI</li><li>#PostgreSQL</li><li>#Airflow</li></ul>
-            </article>
-          </li>
-
-          <li class="job" data-layer="Experience · Commercial Bank">
-            <div class="job-meta"><span class="job-date">Jan 2025 – May 2025</span><span class="job-loc">Singapore</span></div>
-            <article class="job-card">
-              <h3>Commercial Bank</h3>
-              <p class="job-role">// Software Engineer Intern · Security Platform Team</p>
-              <ul class="job-bullets">
-                <li>Built an automated CI/CD pipeline for the IAM Service with GitHub Actions and Docker Compose, reducing deploy rollback risk by 50% with integrated Semgrep security scans.</li>
-                <li>Integrated Prometheus and Grafana with AWS CloudWatch to monitor global transaction service performance, cutting idle EC2 cost by $5,000/month.</li>
-                <li>Implemented secure Java Spring Boot APIs with JWT authorization, input validation and rate limiting, reducing unauthorized request attempts by 45%.</li>
-              </ul>
-              <p class="metric"><span>&gt;</span> −50% rollback risk · −$5K/mo cloud cost</p>
-              <ul class="tags"><li>#SpringBoot</li><li>#AWS</li><li>#CI/CD</li><li>#Security</li></ul>
-            </article>
-          </li>
-
-          <li class="job" data-layer="Experience · U2U Network">
-            <div class="job-meta"><span class="job-date">May 2024 – Aug 2024</span><span class="job-loc">Remote</span></div>
-            <article class="job-card job-card--featured">
-              <h3>U2U Network</h3>
-              <p class="job-role">// Software Engineer Intern · Rust</p>
-              <ul class="job-bullets">
-                <li><strong>Backend Engineering:</strong> Developed Rust-based smart contracts and services for blockchain transaction processing, improving execution efficiency and ensuring deterministic state consistency.</li>
-                <li><strong>Performance &amp; Reliability:</strong> Architected secure validation pipelines using cryptographic primitives and optimized algorithms to support scalable, low-latency transaction throughput.</li>
-              </ul>
-              <p class="metric"><span>&gt;</span> Shipped in <a href="#projects">U2DPN</a>, live on the iOS App Store</p>
-              <ul class="tags"><li>#Rust</li><li>#Blockchain</li><li>#Cryptography</li><li>#LowLatency</li></ul>
-            </article>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- ================= SKILLS ================= -->
-    <section class="section" id="skills">
-      <div class="container">
-        <div class="section-head">
-          <p class="section-label" data-layer="05 / Skills">05 / Skills</p>
-          <h2 data-layer="05 / Skills title">The stack I build and operate with.</h2>
-        </div>
-        <div class="skills-grid">
-          <article class="skill sk-sys" data-layer="Skill · Systems">
-            <div class="skill-top"><span class="skill-n"></span><i></i></div>
-            <p class="skill-big"><span>// </span>Rust · Go</p>
-            <h3>Systems &amp; Languages</h3>
-            <p>Performance-sensitive services where memory safety and predictable latency matter.</p>
-            <ul class="chips"><li>Rust</li><li>Go</li><li>C++</li><li>Java</li><li>Python</li><li>TypeScript</li><li>Swift</li><li>SQL</li></ul>
-          </article>
-          <article class="skill sk-be" data-layer="Skill · Backend">
-            <div class="skill-top"><span class="skill-n"></span><i></i></div>
-            <p class="skill-big"><span>// </span>p95 ↓</p>
-            <h3>Backend &amp; Data</h3>
-            <p>APIs, caching and data stores tuned for throughput and low tail latency.</p>
-            <ul class="chips"><li>FastAPI</li><li>NestJS</li><li>Spring Boot</li><li>REST</li><li>PostgreSQL</li><li>MySQL</li><li>MongoDB</li><li>Redis</li><li>AWS</li></ul>
-          </article>
-          <article class="skill sk-ai" data-layer="Skill · AI">
-            <div class="skill-top"><span class="skill-n"></span><i></i></div>
-            <p class="skill-big"><span>// </span>RAG · LLM</p>
-            <h3>AI &amp; ML</h3>
-            <p>Retrieval pipelines, embeddings and model evaluation for production assistants.</p>
-            <ul class="chips"><li>LLMs</li><li>Embeddings</li><li>RAG</li><li>MCP</li><li>OpenAI API</li><li>Hugging Face</li><li>PyTorch</li><li>XGBoost</li><li>LightGBM</li></ul>
-          </article>
-          <article class="skill sk-ci" data-layer="Skill · CI/CD">
-            <div class="skill-top"><span class="skill-n"></span><i></i></div>
-            <p class="skill-big"><span>// </span>Ship it</p>
-            <h3>CI/CD &amp; Testing</h3>
-            <p>Automated pipelines and test suites that make deploys boring.</p>
-            <ul class="chips"><li>GitHub Actions</li><li>Docker</li><li>Pytest</li><li>Selenium</li><li>Unit &amp; Integration</li><li>Semgrep</li></ul>
-          </article>
-          <article class="skill sk-obs" data-layer="Skill · Observability">
-            <div class="skill-top"><span class="skill-n"></span><i></i></div>
-            <p class="skill-big"><span>// </span>Observe</p>
-            <h3>Observability</h3>
-            <p>Dashboards, alerts and structured logs that shorten time-to-fix.</p>
-            <ul class="chips"><li>Prometheus</li><li>Grafana</li><li>CloudWatch</li><li>Structured Logging</li><li>Debugging</li></ul>
-          </article>
-          <article class="skill sk-cs" data-layer="Skill · Fundamentals">
-            <div class="skill-top"><span class="skill-n"></span><i></i></div>
-            <p class="skill-big"><span>// </span>Berkeley</p>
-            <h3>CS Fundamentals</h3>
-            <p>Algorithms, distributed systems, ML and the math underneath.</p>
-            <ul class="chips"><li>DS &amp; Algorithms</li><li>Distributed &amp; Parallel</li><li>Machine Learning</li><li>Probability</li><li>Linear Algebra</li><li>OOP</li></ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= PROJECTS ================= -->
-    <section class="section canvas-grid" id="projects">
-      <div class="container">
-        <div class="section-head">
-          <p class="section-label" data-layer="06 / Projects">06 / Projects</p>
-          <h2 data-layer="06 / Projects title">Products and repos I've shipped.</h2>
-        </div>
-
-        <ol class="projects">
-          <li class="pj-u2" data-layer="Project · U2DPN">
-            <article class="project project--featured">
-              <div class="term-bar">
-                <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
-                <span class="term-title">~/products/u2dpn</span>
-                <span class="term-num"></span>
-              </div>
-              <div class="project-body">
-                <span class="badge">● Live on the App Store</span>
-                <h3>U2DPN</h3>
-                <p class="project-sub">// U2U Network · Rust backend</p>
-                <p class="project-desc">U2U Network's decentralized private network app, launched on iOS. I worked on the Rust services and smart contracts behind it: transaction processing with deterministic state, and cryptographic validation pipelines built for scalable, low-latency throughput.</p>
-                <p class="metric"><span>&gt;</span> Production launch · scalable, low-latency Rust backend</p>
-                <ul class="tags"><li>#Rust</li><li>#SmartContracts</li><li>#Cryptography</li><li>#DePIN</li></ul>
-                <div class="project-actions">
-                  <a class="btn-pill" href="https://apps.apple.com/vn/app/u2dpn/id6478145991" target="_blank" rel="noopener noreferrer">
-                    View on App Store
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
-                  </a>
-                </div>
-              </div>
-            </article>
-          </li>
-
-          <li class="pj-tl" data-layer="Project · TradingLab">
-            <article class="project">
-              <div class="term-bar">
-                <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
-                <span class="term-title">~/projects/trading-lab</span>
-                <span class="term-num"></span>
-              </div>
-              <div class="project-body">
-                <h3>TradingLab</h3>
-                <p class="project-sub">// Full-stack · Jan 2026 – Present</p>
-                <p class="project-desc">A DCA backtesting platform for multi-asset portfolio simulations with trade execution logic, take-profit / stop-loss triggers and historical analytics. Includes an LLM-powered AI advisor using OpenAI, MCP and SSE streaming with real-time market data and structured risk analysis.</p>
-                <p class="metric"><span>&gt;</span> JWT + Google OAuth · Redis rate limiting · BigNumber.js precision</p>
-                <ul class="tags"><li>#NestJS</li><li>#React</li><li>#TypeScript</li><li>#MongoDB</li><li>#Redis</li><li>#OpenAI</li><li>#Docker</li></ul>
-                <div class="project-actions">
-                  <a class="btn-pill" href="https://github.com/luongthehoang200" target="_blank" rel="noopener noreferrer">
-                    View on GitHub
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
-                  </a>
-                </div>
-              </div>
-            </article>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- ================= CONTACT ================= -->
-    <section class="section" id="contact">
-      <div class="container">
-        <div class="section-head">
-          <p class="section-label" data-layer="07 / Contact">07 / Contact</p>
-          <h2 data-layer="07 / Contact title">Let's build something fast.</h2>
-        </div>
-        <div class="contact-grid">
-          <div>
-            <p class="contact-text" data-layer="Contact text">Looking for Summer 2027 software engineering internships, especially backend, infrastructure and systems roles. My inbox is open.</p>
-            <a class="cta" href="mailto:luongthehoang200@gmail.com" data-layer="Email CTA">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
-              Email me
-            </a>
-          </div>
-          <ul class="contact-links" data-layer="Contact details">
-            <li><a href="mailto:luongthehoang200@gmail.com"><span>Email</span>luongthehoang200@gmail.com<b>↗</b></a></li>
-            <li><a href="https://linkedin.com/in/hoangtheluong" target="_blank" rel="noopener noreferrer"><span>LinkedIn</span>linkedin.com/in/hoangtheluong<b>↗</b></a></li>
-            <li><a href="https://github.com/luongthehoang200" target="_blank" rel="noopener noreferrer"><span>GitHub</span>github.com/luongthehoang200<b>↗</b></a></li>
-            <li><a href="tel:+17745287018"><span>Phone</span>(774) 528-7018<b>↗</b></a></li>
-          </ul>
-        </div>
-      </div>
-    </section>
+    <!-- Sections 03+ are rendered by script.js once a track is chosen -->
+    <div id="gated"></div>
   </main>
 
   <footer class="footer" data-layer="Footer">
@@ -475,6 +121,7 @@
     <p class="mono">Designed layer by layer.</p>
   </footer>
 
+  <script src="content.js"></script>
   <script src="script.js"></script>
 </body>
 </html>
