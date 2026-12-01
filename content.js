@@ -32,7 +32,7 @@ window.PORTFOLIO = {
         code: 'swift',
       },
       skills: ['backend', 'ios', 'web', 'cloud', 'security', 'lang'],
-      projects: ['u2dpn', 'tradinglab'],
+      projects: ['u2dpn', 'aegisid', 'tradinglab', 'fhub', 'llmprobe'],
     },
 
     ai: {
@@ -62,7 +62,7 @@ window.PORTFOLIO = {
         code: 'python',
       },
       skills: ['ai', 'data', 'ml', 'backend', 'lang', 'cloud'],
-      projects: ['tradinglab', 'u2dpn'],
+      projects: ['llmprobe', 'tradinglab', 'fhub', 'u2dpn', 'aegisid'],
     },
 
     quant: {
@@ -92,7 +92,7 @@ window.PORTFOLIO = {
         code: 'quant',
       },
       skills: ['quant', 'ml', 'data', 'lang', 'backend', 'ai'],
-      projects: ['tradinglab', 'u2dpn'],
+      projects: ['tradinglab', 'fhub', 'u2dpn'],
     },
   },
 
@@ -152,8 +152,8 @@ window.PORTFOLIO = {
     },
     web: {
       big: 'React', title: 'Web &amp; Frontend',
-      text: 'React and TypeScript front ends with auth flows, live data and streaming AI responses.',
-      chips: ['React', 'Redux', 'TypeScript', 'SSE streaming', 'HTML/CSS', 'Bootstrap'],
+      text: 'React and Vue front ends with auth flows, real-time data and streaming AI responses, as in TradingLab and Fhub.',
+      chips: ['React', 'Vue', 'TypeScript', 'Redux', 'Node.js', 'Socket.IO', 'SSE streaming', 'HTML/CSS'],
     },
     lang: {
       big: 'Py · TS · Rust', title: 'Languages',
@@ -176,13 +176,13 @@ window.PORTFOLIO = {
     },
     security: {
       big: 'AuthN · Z', title: 'Security',
-      text: 'Identity, access control and secure delivery for production APIs.',
-      chips: ['IAM', 'JWT', 'OAuth 2.0', 'Rate limiting', 'Input validation', 'Semgrep'],
+      text: 'Identity, access control and secure delivery for production APIs, plus security testing for LLM apps (AegisID, llmprobe).',
+      chips: ['IAM', 'JWT', 'OAuth 2.0', 'Argon2id', 'Rate limiting', 'Semgrep', 'Trivy', 'OWASP LLM Top 10'],
     },
     ai: {
       big: 'RAG · LLM', title: 'AI &amp; LLMs',
       text: 'Retrieval pipelines, embeddings, chat assistants and evaluation for production AI.',
-      chips: ['LLMs', 'RAG', 'Embeddings', 'MCP', 'OpenAI API', 'Hugging Face', 'Slack bots'],
+      chips: ['LLMs', 'RAG', 'Embeddings', 'MCP', 'LangChain', 'OpenAI API', 'Hugging Face', 'LLM security'],
     },
     ml: {
       big: 'Models', title: 'Machine Learning',
@@ -289,7 +289,31 @@ window.PORTFOLIO = {
       desc: 'A DCA backtesting platform for multi-asset portfolio simulations with trade execution logic, take-profit / stop-loss triggers and historical analytics. Includes an LLM-powered AI advisor using OpenAI, MCP and SSE streaming with real-time market data and structured risk analysis.',
       metric: 'JWT + Google OAuth · Redis rate limiting · BigNumber.js precision',
       tags: ['NestJS', 'React', 'TypeScript', 'MongoDB', 'Redis', 'OpenAI', 'Docker'],
-      link: ['View on GitHub', 'https://github.com/luongthehoang200'],
+      link: ['View on GitHub', 'https://github.com/po-tech-community/trading-lab'],
+    },
+    aegisid: {
+      path: '~/projects/aegisid', title: 'AegisID',
+      sub: 'Security · Backend · Python',
+      desc: 'A hardened identity and access management API: RS256-only JWT auth with refresh-token rotation, Argon2id password hashing, object-level authorization, strict input validation and a Redis token-bucket rate limiter. It rebuilds from scratch the kind of IAM service I worked on at a bank, with no employer code.',
+      metric: '30 tests covering IDOR, alg:none, key confusion, token replay and mass assignment',
+      tags: ['Python', 'FastAPI', 'PostgreSQL', 'Redis', 'JWT', 'Semgrep', 'Trivy', 'Prometheus'],
+      link: ['View on GitHub', 'https://github.com/luongthehoang200/AegisID'],
+    },
+    llmprobe: {
+      path: '~/projects/llmprobe', title: 'llmprobe',
+      sub: 'AI security · DAST + SAST',
+      desc: 'A security scanner for LLM-powered APIs and code. The dynamic scanner attacks a running API with prompt injection, system-prompt and secret extraction, PII leaks and tool-call RCE. The static analyzer uses AST taint tracking to find model output flowing into eval, SQL or shell calls. Findings map to the OWASP Top 10 for LLM Applications.',
+      metric: '12 API probes · 21 tests · zero dependencies · SARIF output for CI',
+      tags: ['Python', 'LLM security', 'OWASP', 'AST', 'SARIF'],
+      link: ['View on GitHub', 'https://github.com/luongthehoang200/llmprobe'],
+    },
+    fhub: {
+      path: '~/projects/fhub', title: 'Fhub',
+      sub: 'Full-stack · Fintech · AI',
+      desc: 'A financial intelligence platform: multi-provider AI chat and deep research, a market dashboard for stocks, crypto and Vietnamese market data, portfolio and goal tracking, paper-trading and quant simulators, and optional Plaid bank integration.',
+      metric: 'Vue 3 + Express on Netlify Functions · Socket.IO real-time · scheduled market-data jobs',
+      tags: ['Vue', 'Node.js', 'Express', 'MongoDB', 'Socket.IO', 'LangChain', 'OpenAI', 'Plaid'],
+      link: ['View on GitHub', 'https://github.com/luongthehoang200/Fhub'],
     },
   },
 };

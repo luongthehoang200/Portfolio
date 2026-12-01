@@ -404,6 +404,7 @@
     track = id;
     root.dataset.track = id;
     root.style.setProperty('--mode', tr.color);
+    document.title = `Hoang Luong | ${tr.label.replace(/&amp;/g, '&')} · SWE Intern`;
 
     try {
       const url = new URL(window.location.href);
