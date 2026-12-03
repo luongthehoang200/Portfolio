@@ -240,7 +240,7 @@ html.intro [data-layer]:not([data-p]) { opacity: 0; }
 .caret { display: inline-block; width: 8px; height: 15px; background: var(--blue-soft); vertical-align: -2px; animation: blink 1s steps(1) infinite; }
 @keyframes blink { 50% { opacity: 0; } }
 
-.stats { display: grid; gap: 28px; justify-self: end; align-self: end; margin-bottom: 4vh; text-align: right; }
+.stats { display: grid; gap: 28px; justify-self: end; align-self: end; transform: translateY(9vh); text-align: right; }
 .stat { width: 14rem; margin-left: auto; }
 .stat-num {
   font-family: var(--f-display); font-size: clamp(36px, 3.6vw, 64px); line-height: 1;
@@ -416,7 +416,7 @@ html.intro [data-layer]:not([data-p]) { opacity: 0; }
   .hero.has-photo .portrait { left: 50%; height: 84%; }
   .hero.has-photo .hero-visual { display: none; }
   .hero-visual { max-width: 520px; }
-  .stats { justify-self: stretch; align-self: auto; margin-bottom: 0; text-align: left; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+  .stats { justify-self: stretch; align-self: auto; transform: none; text-align: left; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
   .stat { width: auto; margin: 0; }
   .stat-label { margin-left: 0; font-size: 12px; }
   .stats-note { grid-column: 1 / -1; }
