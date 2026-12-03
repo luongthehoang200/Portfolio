@@ -39,13 +39,13 @@ window.PORTFOLIO = {
       short: 'AI/Data',
       color: '#f472b6',
       label: 'AI &amp; Data',
-      text: 'RAG pipelines, LLM evaluation and ML models, and the data pipelines and low-latency backends that feed and serve them.',
-      points: ['RAG · Embeddings · MCP', 'Airflow · Kafka · PostgreSQL', 'PyTorch · XGBoost · LightGBM'],
+      text: 'Agentic AI systems: harness engineering, agent loops and orchestrated coding agents, plus RAG, LLM evals and the data pipelines and low-latency backends that feed them.',
+      points: ['Agent harnesses · loops · Claude Code', 'RAG · Embeddings · MCP · Evals', 'Airflow · Kafka · PyTorch'],
       icon: '<path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3"/>',
       hero: {
-        eyebrow: 'AI ENGINEER · ML · DATA PIPELINES',
+        eyebrow: 'AI ENGINEER · AGENTS · ML · DATA',
         role: 'AI × Data Engineer',
-        intro: 'CS &amp; Applied Math at UC Berkeley. I build the systems behind AI products: data pipelines, RAG and embedding workflows, LLM evaluation, and the low-latency services that serve them.',
+        intro: 'CS &amp; Applied Math at UC Berkeley. I build the systems behind AI products: agent harnesses and loops, RAG and embedding workflows, LLM evaluation, and the data pipelines and low-latency services underneath.',
         stats: [
           ['1M+', 'monthly AI requests metered at EY'],
           ['10K+', 'documents ingested and indexed for RAG'],
@@ -57,11 +57,12 @@ window.PORTFOLIO = {
         body: [
           'At EY I built Python and Airflow pipelines that ingest, validate and index 10K+ internal documents into EYQ\'s retrieval workflows, organized the firm\'s internal resources (workflow guides and compliance policies) so they could be searched, and cut RAG p95 latency by 35% across 50K+ daily requests.',
           'At Finbud AI I automated embedding refresh for 10K+ financial documents and evaluated LLM workflows across 500+ test prompts. At U2U Network I built a Slack AI chatbot with the SEO team, and at eSmart I tuned XGBoost and LightGBM models to triple scoring throughput. I write Python first and reach for Rust on hot data paths. Hugging Face tokenizers and Polars are written in Rust for a reason.',
+          'I work agent-first. I orchestrate Claude Code with subagents, hooks, skills and MCP servers, and I treat the harness around a model as the real engineering: the tools it can call, the context it sees, the loop that plans, acts, checks and retries, and the evals and guardrails that decide when it is done.',
         ],
         file: 'hoang.py',
         code: 'python',
       },
-      skills: ['ai', 'data', 'ml', 'backend', 'lang', 'cloud'],
+      skills: ['agents', 'ai', 'data', 'ml', 'backend', 'lang'],
       projects: ['llmprobe', 'tradinglab', 'fhub', 'u2dpn', 'aegisid'],
     },
 
@@ -123,6 +124,7 @@ window.PORTFOLIO = {
     <span class="f">school</span>=<span class="s">"UC Berkeley · CS + Applied Math"</span>,
     <span class="f">pipelines</span>=[<span class="s">"Airflow"</span>, <span class="s">"Kafka"</span>, <span class="s">"PostgreSQL"</span>],
     <span class="f">llm</span>=[<span class="s">"RAG"</span>, <span class="s">"embeddings"</span>, <span class="s">"MCP"</span>, <span class="s">"evals"</span>],
+    <span class="f">agents</span>=[<span class="s">"harnesses"</span>, <span class="s">"loops"</span>, <span class="s">"Claude Code"</span>],
     <span class="f">ml</span>=[<span class="s">"PyTorch"</span>, <span class="s">"XGBoost"</span>, <span class="s">"LightGBM"</span>],
     <span class="f">scale</span>=<span class="s">"1M+ AI requests / month at EY"</span>,
 )`,
@@ -178,6 +180,11 @@ window.PORTFOLIO = {
       big: 'AuthN · Z', title: 'Security',
       text: 'Identity, access control and secure delivery for production APIs, plus security testing for LLM apps (AegisID, llmprobe).',
       chips: ['IAM', 'JWT', 'OAuth 2.0', 'Argon2id', 'Rate limiting', 'Semgrep', 'Trivy', 'OWASP LLM Top 10'],
+    },
+    agents: {
+      big: 'loop()', title: 'Agentic Engineering',
+      text: 'Harness engineering for LLM agents: tool design, context management and plan → act → verify loops, plus orchestrating coding agents like Claude Code with subagents, hooks, skills and MCP.',
+      chips: ['Harness engineering', 'Agent loops', 'Claude Code', 'Subagents', 'Hooks · Skills', 'MCP', 'Tool calling', 'Context engineering', 'Evals'],
     },
     ai: {
       big: 'RAG · LLM', title: 'AI &amp; LLMs',
