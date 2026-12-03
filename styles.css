@@ -210,6 +210,7 @@ html.intro [data-layer]:not([data-p]) { opacity: 0; }
   color: var(--blue-soft); font-size: clamp(18px, 1.5vw, 26px); line-height: 1.25;
 }
 .hero-intro { margin-top: 12px; max-width: 28rem; font-size: 16px; line-height: 1.625; color: rgba(255, 255, 255, 0.7); }
+.hero-intro strong { color: #fff; font-weight: 600; }
 .cta {
   margin-top: 28px; display: inline-flex; align-items: center; gap: 16px;
   background: var(--blue); color: #fff; padding: 16px 28px 16px 24px; font-size: 14px; font-weight: 700;
@@ -239,7 +240,7 @@ html.intro [data-layer]:not([data-p]) { opacity: 0; }
 .caret { display: inline-block; width: 8px; height: 15px; background: var(--blue-soft); vertical-align: -2px; animation: blink 1s steps(1) infinite; }
 @keyframes blink { 50% { opacity: 0; } }
 
-.stats { display: grid; gap: 28px; justify-self: end; text-align: right; }
+.stats { display: grid; gap: 28px; justify-self: end; align-self: end; margin-bottom: 4vh; text-align: right; }
 .stat { width: 14rem; margin-left: auto; }
 .stat-num {
   font-family: var(--f-display); font-size: clamp(36px, 3.6vw, 64px); line-height: 1;
@@ -415,7 +416,7 @@ html.intro [data-layer]:not([data-p]) { opacity: 0; }
   .hero.has-photo .portrait { left: 50%; height: 84%; }
   .hero.has-photo .hero-visual { display: none; }
   .hero-visual { max-width: 520px; }
-  .stats { justify-self: stretch; text-align: left; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+  .stats { justify-self: stretch; align-self: auto; margin-bottom: 0; text-align: left; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
   .stat { width: auto; margin: 0; }
   .stat-label { margin-left: 0; font-size: 12px; }
   .stats-note { grid-column: 1 / -1; }

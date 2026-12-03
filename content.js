@@ -9,13 +9,13 @@ window.PORTFOLIO = {
       short: 'SWE',
       color: '#34d399',
       label: 'Software Engineering',
-      text: 'Backend services, iOS in Swift and web apps, plus the CI/CD, testing and observability that let teams ship with confidence.',
-      points: ['FastAPI · Spring Boot · NestJS', 'Swift · iOS · Rust core', 'CI/CD · Testing · Observability'],
+      text: 'Backend and high-performance systems tuned for low latency, the web apps on top of them, and iOS in Swift, with the CI/CD, testing and observability that let teams ship with confidence.',
+      points: ['Backend · low latency · p95 tuning', 'Web · React · TypeScript', 'iOS · Swift · Rust core'],
       icon: '<rect x="3" y="4" width="18" height="6" rx="1.5"/><rect x="3" y="14" width="18" height="6" rx="1.5"/><path d="M7 7h.01M7 17h.01"/>',
       hero: {
-        eyebrow: 'BACKEND · iOS · WEB · PLATFORM',
+        eyebrow: 'BACKEND · HIGH-PERFORMANCE · WEB · iOS',
         role: 'Software Engineer',
-        intro: 'CS &amp; Applied Math at UC Berkeley. I build scalable backend services and the apps on top of them: FastAPI and Spring Boot APIs, React web apps, and a Swift iOS app on a shared Rust core.',
+        intro: 'CS &amp; Applied Math at UC Berkeley. I focus on backend and high-performance systems: low-latency APIs, caching and streaming tuned for tail latency, then the React web apps and Swift iOS client built on top of them.',
         stats: [
           ['300K+', 'users on EY\'s GenAI platform I built services for'],
           ['1.2K+', 'concurrent users at p95 under 300ms'],
@@ -23,15 +23,15 @@ window.PORTFOLIO = {
         ],
       },
       about: {
-        title: 'I build software that holds up in production.',
+        title: 'I build fast backends that hold up in production.',
         body: [
           'At EY I built backend services for EYQ, the firm\'s enterprise GenAI platform: token metering and file-quota services for 300K+ users and 1M+ monthly AI requests, plus the pipelines that keep its knowledge base current. At Finbud AI I scaled a FastAPI + Redis backend to 1,200+ concurrent users at p95 under 300ms.',
-          'On mobile, I worked on U2U Network\'s U2DPN iOS app in Swift, built on a shared Rust core. At a commercial bank I built the platform side: CI/CD with security scans, monitoring and safer releases. I use AI tools as real collaborators, and I build them too, like the Slack AI assistant I made with U2U\'s SEO team.',
+          'I care about performance end to end: profiling hot paths, caching, async I/O and keeping p95 low under load. On the web I build React and TypeScript front ends for those services, and on mobile I worked on U2U Network\'s U2DPN iOS app in Swift, built on a shared Rust core. At a commercial bank I built the platform side: CI/CD with security scans, monitoring and safer releases. I use AI tools as real collaborators, and I build them too, like the Slack AI assistant I made with U2U\'s SEO team.',
         ],
         file: 'Hoang.swift',
         code: 'swift',
       },
-      skills: ['backend', 'ios', 'web', 'cloud', 'security', 'lang'],
+      skills: ['backend', 'web', 'ios', 'cloud', 'security', 'lang'],
       projects: ['u2dpn', 'aegisid', 'tradinglab', 'fhub', 'llmprobe'],
     },
 
@@ -98,9 +98,9 @@ window.PORTFOLIO = {
 
   /* ---------- Landing hero (before a track is chosen) ---------- */
   landing: {
-    eyebrow: 'SWE · iOS · AI &amp; DATA · QUANT',
+    eyebrow: 'SWE · AI &amp; DATA · QUANT',
     role: 'Software Engineer Intern',
-    intro: 'CS &amp; Applied Math at UC Berkeley, looking for Summer 2027 software engineering internships. Pick the track that fits your team and the page will rebuild around it.',
+    intro: 'Undergraduate at UC Berkeley, College of Letters &amp; Science.<br><strong>Applied Mathematics BA · Computer Science</strong>',
     stats: [
       ['5', 'software engineering internships, incl. EY'],
       ['1M+', 'monthly AI requests through systems I built'],
@@ -141,8 +141,8 @@ window.PORTFOLIO = {
   /* ---------- Skill cards (each track picks 6, in order) ---------- */
   skills: {
     backend: {
-      big: 'p95 ↓', title: 'Backend &amp; APIs',
-      text: 'REST services, caching, queues and data stores tuned for throughput and low tail latency.',
+      big: 'p95 ↓', title: 'Backend &amp; High-Performance Systems',
+      text: 'Low-latency services: profiling hot paths, caching, async I/O, queues and data stores tuned for throughput and tail latency.',
       chips: ['FastAPI', 'Spring Boot', 'NestJS', 'REST', 'PostgreSQL', 'MongoDB', 'Redis', 'Kafka'],
     },
     ios: {
@@ -158,7 +158,7 @@ window.PORTFOLIO = {
     lang: {
       big: 'Py · TS · Rust', title: 'Languages',
       text: {
-        swe: 'Python and TypeScript day to day, Swift for iOS, Java and Go on the backend, and Rust for latency-critical shared code.',
+        swe: 'Python, Java and Go on the backend, TypeScript for the web, Swift for iOS, and Rust or C++ for latency-critical paths.',
         ai: 'Python for models and pipelines, and Rust for fast data paths like tokenizers and dataframes.',
         quant: 'Python for research, and Rust or C++ when execution speed and determinism matter.',
       },
