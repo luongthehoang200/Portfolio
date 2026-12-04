@@ -100,7 +100,7 @@ window.PORTFOLIO = {
   landing: {
     eyebrow: 'SWE · AI &amp; DATA · QUANT',
     role: 'Software Engineer Intern',
-    intro: '<strong>BA in Applied Mathematics and Computer Science</strong><br>UC Berkeley',
+    intro: '<strong>BA in Applied Mathematics and Computer Science</strong><br>Undergraduate at UC Berkeley, College of Letters &amp; Science',
     stats: [
       ['5', 'software engineering internships, incl. EY'],
       ['1M+', 'monthly AI requests through systems I built'],
