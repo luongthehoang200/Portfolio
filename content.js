@@ -181,8 +181,8 @@ window.PORTFOLIO = {
     },
     ai: {
       big: 'RAG · LLM', title: 'AI &amp; LLMs',
-      text: 'Retrieval pipelines, embeddings, chat assistants and evaluation for production AI.',
-      chips: ['LLMs', 'RAG', 'Embeddings', 'MCP', 'LangChain', 'OpenAI API', 'Hugging Face', 'LLM security'],
+      text: 'Retrieval pipelines, agentic RAG and multi-agent systems with LangGraph, plus the harness and evaluation around them for production AI.',
+      chips: ['LLMs', 'RAG', 'Agentic RAG', 'LangGraph', 'Multi-agent systems', 'Harness engineering', 'Embeddings', 'MCP', 'LangChain', 'OpenAI API', 'Hugging Face', 'LLM security'],
     },
     ml: {
       big: 'Models', title: 'Machine Learning',
