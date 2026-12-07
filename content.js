@@ -39,8 +39,8 @@ window.PORTFOLIO = {
       short: 'AI/Data',
       color: '#f472b6',
       label: 'AI &amp; Data',
-      text: 'RAG pipelines, LLM evaluation and ML models, and the data pipelines and low-latency backends that feed and serve them.',
-      points: ['RAG · Embeddings · MCP', 'Airflow · Kafka · PostgreSQL', 'PyTorch · XGBoost · LightGBM'],
+      text: 'Agentic RAG and multi-agent systems with LangGraph, LLM evaluation and ML models, and the data pipelines and low-latency backends that feed and serve them.',
+      points: ['LangGraph · Agentic RAG', 'Multi-agent systems · MCP', 'Harness engineering · Evals', 'Airflow · Kafka · PyTorch'],
       icon: '<path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3"/>',
       hero: {
         eyebrow: 'AI ENGINEER · ML · DATA PIPELINES',
