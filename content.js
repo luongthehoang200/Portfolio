@@ -69,8 +69,8 @@ window.PORTFOLIO = {
       short: 'Quant',
       color: '#a78bfa',
       label: 'Quant Finance',
-      text: 'Applied math, probability and backtesting, with production work at a bank and a financial AI startup.',
-      points: ['Probability · Statistics · Linear Algebra', 'Backtesting · Risk analysis', 'Python · C++ · Rust'],
+      text: 'Applied math, probability and backtesting, plus EY Finance Learning in ratio, trend and common-size analysis and market valuations. Production work at a bank and a financial AI startup.',
+      points: ['Probability · Statistics · Linear Algebra', 'Backtesting · Risk analysis', 'EY Finance Learning', 'Ratio · Trend · Common Size', 'Market Valuations', 'Python · C++ · Rust'],
       icon: '<path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 6-6"/>',
       hero: {
         eyebrow: 'QUANT · BACKTESTING · FINTECH',
