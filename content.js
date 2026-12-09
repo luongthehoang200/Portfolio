@@ -32,7 +32,7 @@ window.PORTFOLIO = {
         code: 'swift',
       },
       skills: ['backend', 'web', 'ios', 'cloud', 'security', 'lang'],
-      projects: ['u2dpn', 'aegisid', 'tradinglab', 'fhub', 'llmprobe'],
+      projects: ['u2dpn', 'gatekeeper', 'aegisid', 'tradinglab', 'fhub', 'llmprobe'],
     },
 
     ai: {
@@ -62,7 +62,7 @@ window.PORTFOLIO = {
         code: 'python',
       },
       skills: ['ai', 'data', 'ml', 'backend', 'lang', 'cloud'],
-      projects: ['llmprobe', 'tradinglab', 'fhub', 'u2dpn', 'aegisid'],
+      projects: ['llmprobe', 'gatekeeper', 'tradinglab', 'fhub', 'u2dpn', 'aegisid'],
     },
 
     quant: {
@@ -176,8 +176,8 @@ window.PORTFOLIO = {
     },
     security: {
       big: 'AuthN · Z', title: 'Security',
-      text: 'Identity, access control and secure delivery for production APIs, plus security testing for LLM apps (AegisID, llmprobe).',
-      chips: ['IAM', 'JWT', 'OAuth 2.0', 'Argon2id', 'Rate limiting', 'Semgrep', 'Trivy', 'OWASP LLM Top 10'],
+      text: 'Identity, access control and secure delivery for production APIs, plus security testing for LLM apps and AI agents (Gatekeeper, AegisID, llmprobe).',
+      chips: ['IAM', 'Zero Trust', 'JWT', 'OAuth 2.0', 'MFA', 'Argon2id', 'Rate limiting', 'Semgrep', 'Trivy', 'OWASP LLM Top 10'],
     },
     ai: {
       big: 'RAG · LLM', title: 'AI &amp; LLMs',
@@ -298,6 +298,14 @@ window.PORTFOLIO = {
       metric: '30 tests covering IDOR, alg:none, key confusion, token replay and mass assignment',
       tags: ['Python', 'FastAPI', 'PostgreSQL', 'Redis', 'JWT', 'Semgrep', 'Trivy', 'Prometheus'],
       link: ['View on GitHub', 'https://github.com/luongthehoang200/AegisID'],
+    },
+    gatekeeper: {
+      path: '~/projects/gatekeeper', title: 'Gatekeeper',
+      sub: 'Zero Trust IAM · AI agent security · Python',
+      desc: 'A Zero Trust identity and access gateway. It scores the risk of every sign-in (impossible travel, new device, breached password, password spray), uses YAML policy-as-code to allow, require MFA or block, and enforces RBAC + ABAC down to the field level. AI agents acting for a user get a scoped, read-only token that expires in 2 minutes, so even a successful prompt injection can\'t delete data.',
+      metric: '54 security tests · 12-scene attack/defense demo · STRIDE threat model · CI with SAST, CVE scan and ZAP DAST',
+      tags: ['Python', 'FastAPI', 'ZeroTrust', 'JWT', 'MFA', 'Argon2id', 'RBAC', 'ABAC', 'ClaudeAPI', 'Docker'],
+      link: ['View on GitHub', 'https://github.com/luongthehoang200/gatekeeper'],
     },
     llmprobe: {
       path: '~/projects/llmprobe', title: 'llmprobe',
