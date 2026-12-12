@@ -32,7 +32,7 @@ window.PORTFOLIO = {
         code: 'swift',
       },
       skills: ['backend', 'web', 'ios', 'cloud', 'security', 'lang'],
-      projects: ['u2dpn', 'gatekeeper', 'aegisid', 'tradinglab', 'fhub', 'llmprobe'],
+      projects: ['u2dpn', 'gatekeeper', 'aegisid', 'bearcharts', 'fhub', 'llmprobe'],
     },
 
     ai: {
@@ -62,7 +62,7 @@ window.PORTFOLIO = {
         code: 'python',
       },
       skills: ['ai', 'data', 'ml', 'backend', 'lang', 'cloud'],
-      projects: ['llmprobe', 'gatekeeper', 'tradinglab', 'fhub', 'u2dpn', 'aegisid'],
+      projects: ['llmprobe', 'gatekeeper', 'bearcharts', 'fhub', 'u2dpn', 'aegisid'],
     },
 
     quant: {
@@ -85,14 +85,14 @@ window.PORTFOLIO = {
       about: {
         title: 'Math first, then make it fast.',
         body: [
-          'I study Applied Mathematics alongside CS and have tutored 450+ sessions in calculus, probability, statistics, differential equations and linear algebra. I\'m tech lead of a quantitative finance project in Berkeley\'s COMPSCI 198. TradingLab, my DCA backtesting platform, simulates multi-asset portfolios with take-profit and stop-loss logic and uses arbitrary-precision math so no rounding errors creep in.',
+          'I study Applied Mathematics alongside CS and have tutored 450+ sessions in calculus, probability, statistics, differential equations and linear algebra. I\'m tech lead of BearCharts, a quantitative finance project in Berkeley\'s COMPSCI 198: a DCA backtesting app that replays investment plans on real price history with take-profit and stop-loss rules, using exact decimal math so no rounding errors creep in.',
           'At Finbud AI I built the backend for a financial RAG assistant over 10K+ financial documents. At a commercial bank I monitored global transaction services with Prometheus, Grafana and CloudWatch. For latency-sensitive paths I reach for Rust or C++.',
         ],
         file: 'hoang.py',
         code: 'quant',
       },
       skills: ['quant', 'ml', 'data', 'lang', 'backend', 'ai'],
-      projects: ['tradinglab', 'fhub', 'u2dpn'],
+      projects: ['bearcharts', 'fhub', 'u2dpn'],
     },
   },
 
@@ -132,7 +132,7 @@ window.PORTFOLIO = {
     <span class="f">role</span>=<span class="s">"Quant Developer Intern"</span>,
     <span class="f">math</span>=[<span class="s">"probability"</span>, <span class="s">"statistics"</span>, <span class="s">"linear algebra"</span>],
     <span class="f">leads</span>=<span class="s">"COMPSCI 198 quant project"</span>,
-    <span class="f">built</span>=<span class="s">"TradingLab: multi-asset DCA backtester"</span>,
+    <span class="f">built</span>=<span class="s">"BearCharts: DCA backtester (Tech Lead)"</span>,
     <span class="f">precision</span>=<span class="s">"arbitrary precision, no float drift"</span>,
     <span class="f">fast_paths</span>=[<span class="s">"Rust"</span>, <span class="s">"C++"</span>],
 )`,
@@ -152,7 +152,7 @@ window.PORTFOLIO = {
     },
     web: {
       big: 'React', title: 'Web &amp; Frontend',
-      text: 'React and Vue front ends with auth flows, real-time data and streaming AI responses, as in TradingLab and Fhub.',
+      text: 'React and Vue front ends with auth flows, real-time data and streaming AI responses, as in BearCharts and Fhub.',
       chips: ['React', 'Vue', 'TypeScript', 'Redux', 'Node.js', 'Socket.IO', 'SSE streaming', 'HTML/CSS'],
     },
     lang: {
@@ -263,7 +263,7 @@ window.PORTFOLIO = {
     {
       title: 'Tech Lead · COMPSCI 198',
       org: 'UC Berkeley', date: 'Ongoing',
-      text: 'Leading a student team building a quantitative finance project: setting the architecture, splitting work into milestones and reviewing code.',
+      text: 'Leading a student team building <a href="#projects">BearCharts</a>, a Bitcoin backtesting web app: setting the architecture, splitting work into milestones and reviewing code.',
     },
     {
       title: 'Teaching Assistant · Mathematics',
@@ -283,13 +283,13 @@ window.PORTFOLIO = {
       tags: ['Swift', 'iOS', 'Rust', 'Kafka', 'Cryptography'],
       link: ['View on App Store', 'https://apps.apple.com/vn/app/u2dpn/id6478145991'],
     },
-    tradinglab: {
-      path: '~/projects/trading-lab', title: 'TradingLab',
-      sub: 'Full-stack · Quant · Jan 2026 – Present',
-      desc: 'A DCA backtesting platform for multi-asset portfolio simulations with trade execution logic, take-profit / stop-loss triggers and historical analytics. Includes an LLM-powered AI advisor using OpenAI, MCP and SSE streaming with real-time market data and structured risk analysis.',
-      metric: 'JWT + Google OAuth · Redis rate limiting · BigNumber.js precision',
-      tags: ['NestJS', 'React', 'TypeScript', 'MongoDB', 'Redis', 'OpenAI', 'Docker'],
-      link: ['View on GitHub', 'https://github.com/po-tech-community/trading-lab'],
+    bearcharts: {
+      path: '~/projects/bearcharts', title: 'BearCharts',
+      sub: 'Tech Lead · COMPSCI 198 · Full-stack · Quant',
+      desc: 'A paper-trading and backtesting web app for Bitcoin and Ethereum. Users design a DCA plan with take-profit and stop-loss rules, replay it on real price history, and see ROI, max drawdown and every trade on TradingView-style charts. An AI advisor streams answers over SSE, grounded in a backtest the server re-runs so the model never sees made-up numbers. As tech lead I set the architecture and API contract, split the work into tasks and reviewed the team\'s code.',
+      metric: 'BigNumber.js exact decimal math · dual-token JWT with HttpOnly refresh cookie · prices served from our own MongoDB · 30 tests',
+      tags: ['React', 'Node.js', 'Express', 'MongoDB', 'JWT', 'OpenAI', 'SSE', 'Tailwind'],
+      link: ['View on GitHub', 'https://github.com/luongthehoang200/bearcharts'],
     },
     aegisid: {
       path: '~/projects/aegisid', title: 'AegisID',
