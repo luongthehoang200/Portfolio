@@ -17,7 +17,7 @@ window.PORTFOLIO = {
         role: 'Software Engineer',
         intro: 'CS &amp; Applied Math at UC Berkeley. I focus on backend and high-performance systems: low-latency APIs, caching and streaming tuned for tail latency, then the React web apps and Swift iOS client built on top of them.',
         stats: [
-          ['300K+', 'users on EY\'s GenAI platform I built services for'],
+          ['300+', 'users on EY\'s GenAI platform I built services for'],
           ['1.2K+', 'concurrent users at p95 under 300ms'],
           ['50%', 'less deploy rollback risk from CI/CD I built'],
         ],
@@ -25,7 +25,7 @@ window.PORTFOLIO = {
       about: {
         title: 'I build fast backends that hold up in production.',
         body: [
-          'At EY I built backend services for EYQ, the firm\'s enterprise GenAI platform: token metering and file-quota services for 300K+ users and 1M+ monthly AI requests, plus the pipelines that keep its knowledge base current. At Finbud AI I scaled a FastAPI + Redis backend to 1,200+ concurrent users at p95 under 300ms.',
+          'At EY I built backend services for EYQ, the firm\'s enterprise GenAI platform: token metering and file-quota services for 300+ users and 1K+ monthly AI requests, plus the pipelines that keep its knowledge base current. At Finbud AI I scaled a FastAPI + Redis backend to 1,200+ concurrent users at p95 under 300ms.',
           'I care about performance end to end: profiling hot paths, caching, async I/O and keeping p95 low under load. On the web I build React and TypeScript front ends for those services, and on mobile I worked on U2U Network\'s U2DPN iOS app in Swift, built on a shared Rust core. At a commercial bank I built the platform side: CI/CD with security scans, monitoring and safer releases. I use AI tools as real collaborators, and I build them too, like the Slack AI assistant I made with U2U\'s SEO team.',
         ],
         file: 'Hoang.swift',
@@ -47,7 +47,7 @@ window.PORTFOLIO = {
         role: 'AI × Data Engineer',
         intro: 'CS &amp; Applied Math at UC Berkeley. I build the systems behind AI products: data pipelines, RAG and embedding workflows, LLM evaluation, and the low-latency services that serve them.',
         stats: [
-          ['1M+', 'monthly AI requests metered at EY'],
+          ['1K+', 'monthly AI requests metered at EY'],
           ['10K+', 'documents ingested and indexed for RAG'],
           ['35%', 'lower RAG p95 latency across 50K+ daily requests'],
         ],
@@ -103,7 +103,7 @@ window.PORTFOLIO = {
     intro: '<strong>BA in Applied Mathematics and Computer Science</strong><br>Undergraduate at UC Berkeley, College of Letters &amp; Science<br>Expected May 2028',
     stats: [
       ['5', 'software engineering internships, incl. EY'],
-      ['1M+', 'monthly AI requests through systems I built'],
+      ['1K+', 'monthly AI requests through systems I built'],
       ['450+', 'math tutoring sessions led'],
     ],
   },
@@ -124,7 +124,7 @@ window.PORTFOLIO = {
     <span class="f">pipelines</span>=[<span class="s">"Airflow"</span>, <span class="s">"Kafka"</span>, <span class="s">"PostgreSQL"</span>],
     <span class="f">llm</span>=[<span class="s">"RAG"</span>, <span class="s">"embeddings"</span>, <span class="s">"MCP"</span>, <span class="s">"evals"</span>],
     <span class="f">ml</span>=[<span class="s">"PyTorch"</span>, <span class="s">"XGBoost"</span>, <span class="s">"LightGBM"</span>],
-    <span class="f">scale</span>=<span class="s">"1M+ AI requests / month at EY"</span>,
+    <span class="f">scale</span>=<span class="s">"1K+ AI requests / month at EY"</span>,
 )`,
     quant: `<span class="k">from</span> decimal <span class="k">import</span> Decimal
 
@@ -203,12 +203,12 @@ window.PORTFOLIO = {
       date: 'May 2025 to Aug 2025', loc: 'Southeast Asia',
       featured: true,
       bullets: [
-        'Engineered EYQ platform backend features with Python, FastAPI, PostgreSQL and Redis: token metering and file quota services tracking 300K+ users and 1M+ monthly AI requests for enterprise GenAI usage management.',
+        'Engineered EYQ platform backend features with Python, FastAPI, PostgreSQL and Redis: token metering and file quota services tracking 300+ users and 1K+ monthly AI requests for enterprise GenAI usage management.',
         'Optimized low latency LLM and RAG request pipelines with async Python, Redis caching and connection pooling, cutting p95 latency by 35% across 50K+ daily requests.',
         'Developed Python and Airflow pipelines to ingest, validate and index 10K+ internal documents and data sources into EYQ retrieval workflows, reducing stale or missing data by 40%.',
         'Organized internal engineering resources (workflow guides, process documentation and compliance policies) into a structured, searchable knowledge base indexed for EYQ retrieval, so teams could find the approved process in one place.',
       ],
-      metric: '300K+ users · 1M+ AI requests/mo · 35% lower p95',
+      metric: '300+ users · 1K+ AI requests/mo · 35% lower p95',
       tags: ['Python', 'FastAPI', 'PostgreSQL', 'Redis', 'Airflow', 'RAG'],
     },
     {
