@@ -26,7 +26,7 @@ window.PORTFOLIO = {
         title: 'I build fast backends that hold up in production.',
         body: [
           'At EY I built backend services for EYQ, the firm\'s enterprise GenAI platform: token metering and file-quota services for 300+ users and 1K+ monthly AI requests, plus the pipelines that keep its knowledge base current. At Finbud AI I scaled a FastAPI + Redis backend to 1,200+ concurrent users at p95 under 300ms.',
-          'I care about performance end to end: profiling hot paths, caching, async I/O and keeping p95 low under load. On the web I build React and TypeScript front ends for those services, and on mobile I worked on U2U Network\'s U2DPN iOS app in Swift, built on a shared Rust core. At a commercial bank I built the platform side: CI/CD with security scans, monitoring and safer releases. I use AI tools as real collaborators, and I build them too, like the Slack AI assistant I made with U2U\'s SEO team.',
+          'I care about performance end to end: profiling hot paths, caching, async I/O and keeping p95 low under load. On the web I build React and TypeScript front ends for those services, and on mobile I worked on U2U Network\'s U2DPN iOS app in Swift, built on a shared Rust core. At eSmart I built the platform side: CI/CD with security scans, monitoring and safer releases. I use AI tools as real collaborators, and I build them too, like the Slack AI assistant I made with U2U\'s SEO team.',
         ],
         file: 'Hoang.swift',
         code: 'swift',
@@ -69,24 +69,24 @@ window.PORTFOLIO = {
       short: 'Quant',
       color: '#a78bfa',
       label: 'Quant Finance',
-      text: 'Applied math, probability and backtesting, plus EY Finance Learning in ratio, trend and common-size analysis and market valuations. Production work at a bank and a financial AI startup.',
+      text: 'Applied math, probability and backtesting, plus EY Finance Learning in ratio, trend and common-size analysis and market valuations. Production work at a financial AI startup.',
       points: ['Probability · Statistics · Linear Algebra', 'Backtesting · Risk analysis', 'EY Finance Learning', 'Ratio · Trend · Common Size', 'Market Valuations', 'Python · C++ · Rust'],
       icon: '<path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 6-6"/>',
       hero: {
         eyebrow: 'QUANT · BACKTESTING · FINTECH',
         role: 'Quant × Developer',
-        intro: 'Applied Math &amp; CS at UC Berkeley. I build trading and financial systems with careful math and fast code: a multi-asset backtester, a financial RAG assistant, and transaction monitoring at a bank.',
+        intro: 'Applied Math &amp; CS at UC Berkeley. I build trading and financial systems with careful math and fast code: a multi-asset backtester, a financial RAG assistant, and a payments engine.',
         stats: [
           ['450+', 'tutoring sessions in probability, stats &amp; linear algebra'],
           ['10K+', 'financial documents in a RAG pipeline'],
-          ['2', 'fintech internships: a financial AI startup and a bank'],
+          ['1,200+', 'concurrent users on a financial AI backend'],
         ],
       },
       about: {
         title: 'Math first, then make it fast.',
         body: [
           'I study Applied Mathematics alongside CS and have tutored 450+ sessions in calculus, probability, statistics, differential equations and linear algebra. I\'m tech lead of BearCharts, a quantitative finance project in Berkeley\'s COMPSCI 198: a DCA backtesting app that replays investment plans on real price history with take-profit and stop-loss rules, using exact decimal math so no rounding errors creep in.',
-          'At Finbud AI I built the backend for a financial RAG assistant over 10K+ financial documents. At a commercial bank I monitored global transaction services with Prometheus, Grafana and CloudWatch. For latency-sensitive paths I reach for Rust or C++.',
+          'At Finbud AI I built the backend for a financial RAG assistant over 10K+ financial documents. At eSmart I monitored global transaction services with Prometheus, Grafana and CloudWatch. For latency-sensitive paths I reach for Rust or C++.',
         ],
         file: 'hoang.py',
         code: 'quant',
@@ -102,7 +102,7 @@ window.PORTFOLIO = {
     role: 'Software Engineer Intern',
     intro: '<strong>BA in Applied Mathematics and Computer Science</strong><br>Undergraduate at UC Berkeley, College of Letters &amp; Science<br>Expected May 2028',
     stats: [
-      ['5', 'software engineering internships, incl. EY'],
+      ['4', 'software engineering internships, incl. EY'],
       ['1K+', 'monthly AI requests through systems I built'],
       ['450+', 'math tutoring sessions led'],
     ],
@@ -228,20 +228,12 @@ window.PORTFOLIO = {
       bullets: [
         'Implemented Prometheus/Grafana dashboards and structured logging to track pipeline health and failures, cutting debugging time by 40%.',
         'Optimized XGBoost and LightGBM models for ML driven content scoring, improving weekly content processing throughput by 3x.',
-      ],
-      metric: '3x throughput · 40% less debugging time',
-      tags: ['Prometheus', 'Grafana', 'XGBoost', 'LightGBM'],
-    },
-    {
-      company: 'Commercial Bank', role: 'Software Engineer Intern · Security Platform Team',
-      date: 'Jan 2025 to May 2025', loc: 'Singapore',
-      bullets: [
         'Built an automated CI/CD pipeline for the IAM Service with GitHub Actions and Docker Compose, reducing deploy rollback risk by 50% with integrated Semgrep security scans.',
         'Integrated Prometheus and Grafana with AWS CloudWatch to monitor global transaction service performance, cutting idle EC2 cost by $5,000/month.',
         'Implemented secure Java Spring Boot APIs with JWT authorization, input validation and rate limiting, reducing unauthorized request attempts by 45%.',
       ],
-      metric: '50% less rollback risk · 45% fewer unauthorized requests',
-      tags: ['Spring Boot', 'AWS', 'CI/CD', 'Security'],
+      metric: '3x throughput · 40% less debugging time · 50% less rollback risk · 45% fewer unauthorized requests',
+      tags: ['Prometheus', 'Grafana', 'XGBoost', 'LightGBM', 'Spring Boot', 'AWS', 'CI/CD', 'Security'],
     },
     {
       company: 'U2U Network', role: 'Software Engineer Intern · iOS &amp; Rust',
@@ -302,7 +294,7 @@ window.PORTFOLIO = {
     aegisid: {
       path: '~/projects/aegisid', title: 'AegisID',
       sub: 'Security · Backend · Python',
-      desc: 'A hardened identity and access management API: RS256-only JWT auth with refresh-token rotation, Argon2id password hashing, object-level authorization, strict input validation and a Redis token-bucket rate limiter. It rebuilds from scratch the kind of IAM service I worked on at a bank, with no employer code.',
+      desc: 'A hardened identity and access management API: RS256-only JWT auth with refresh-token rotation, Argon2id password hashing, object-level authorization, strict input validation and a Redis token-bucket rate limiter. It rebuilds from scratch the kind of IAM service I worked on during an internship, with no employer code.',
       metric: '30 tests covering IDOR, alg:none, key confusion, token replay and mass assignment',
       tags: ['Python', 'FastAPI', 'PostgreSQL', 'Redis', 'JWT', 'Semgrep', 'Trivy', 'Prometheus'],
       link: ['View on GitHub', 'https://github.com/luongthehoang200/AegisID'],
