@@ -19,7 +19,7 @@ window.PORTFOLIO = {
         stats: [
           ['300K+', 'users on EY\'s GenAI platform I built services for'],
           ['1.2K+', 'concurrent users at p95 under 300ms'],
-          ['−50%', 'deploy rollback risk from CI/CD I built'],
+          ['50%', 'less deploy rollback risk from CI/CD I built'],
         ],
       },
       about: {
@@ -32,7 +32,7 @@ window.PORTFOLIO = {
         code: 'swift',
       },
       skills: ['backend', 'web', 'ios', 'cloud', 'security', 'lang'],
-      projects: ['u2dpn', 'gatekeeper', 'aegisid', 'bearcharts', 'fhub', 'llmprobe'],
+      projects: ['u2dpn', 'ledgerline', 'gatekeeper', 'aegisid', 'bearcharts', 'fhub', 'llmprobe'],
     },
 
     ai: {
@@ -40,7 +40,7 @@ window.PORTFOLIO = {
       color: '#f472b6',
       label: 'AI &amp; Data',
       text: 'Agentic RAG and multi-agent systems with LangGraph, LLM evaluation and ML models, and the data pipelines and low-latency backends that feed and serve them.',
-      points: ['LangGraph · Agentic RAG', 'Multi-agent systems · MCP', 'Harness engineering · Evals', 'Airflow · Kafka · PyTorch'],
+      points: ['LangGraph · Agentic RAG', 'Multi agent systems · MCP', 'Harness engineering · Evals', 'Airflow · Kafka · PyTorch'],
       icon: '<path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3"/>',
       hero: {
         eyebrow: 'AI ENGINEER · ML · DATA PIPELINES',
@@ -49,7 +49,7 @@ window.PORTFOLIO = {
         stats: [
           ['1M+', 'monthly AI requests metered at EY'],
           ['10K+', 'documents ingested and indexed for RAG'],
-          ['−35%', 'RAG p95 latency across 50K+ daily requests'],
+          ['35%', 'lower RAG p95 latency across 50K+ daily requests'],
         ],
       },
       about: {
@@ -62,7 +62,7 @@ window.PORTFOLIO = {
         code: 'python',
       },
       skills: ['ai', 'data', 'ml', 'backend', 'lang', 'cloud'],
-      projects: ['llmprobe', 'gatekeeper', 'bearcharts', 'fhub', 'u2dpn', 'aegisid'],
+      projects: ['llmprobe', 'gatekeeper', 'ledgerline', 'bearcharts', 'fhub', 'u2dpn', 'aegisid'],
     },
 
     quant: {
@@ -92,7 +92,7 @@ window.PORTFOLIO = {
         code: 'quant',
       },
       skills: ['quant', 'ml', 'data', 'lang', 'backend', 'ai'],
-      projects: ['bearcharts', 'fhub', 'u2dpn'],
+      projects: ['bearcharts', 'ledgerline', 'fhub', 'u2dpn'],
     },
   },
 
@@ -100,7 +100,7 @@ window.PORTFOLIO = {
   landing: {
     eyebrow: 'SWE · AI &amp; DATA · QUANT',
     role: 'Software Engineer Intern',
-    intro: '<strong>BA in Applied Mathematics and Computer Science</strong><br>Undergraduate at UC Berkeley, College of Letters &amp; Science',
+    intro: '<strong>BA in Applied Mathematics and Computer Science</strong><br>Undergraduate at UC Berkeley, College of Letters &amp; Science<br>Expected May 2028',
     stats: [
       ['5', 'software engineering internships, incl. EY'],
       ['1M+', 'monthly AI requests through systems I built'],
@@ -200,58 +200,58 @@ window.PORTFOLIO = {
   experience: [
     {
       company: 'Ernst &amp; Young (EY.ai)', role: 'Software Engineering Intern',
-      date: 'May 2025 – Aug 2025', loc: 'Southeast Asia',
+      date: 'May 2025 to Aug 2025', loc: 'Southeast Asia',
       featured: true,
       bullets: [
-        'Engineered EYQ platform backend features with Python, FastAPI, PostgreSQL and Redis: token metering and file-quota services tracking 300K+ users and 1M+ monthly AI requests for enterprise GenAI usage management.',
-        'Optimized low-latency LLM and RAG request pipelines with async Python, Redis caching and connection pooling, cutting p95 latency by 35% across 50K+ daily requests.',
+        'Engineered EYQ platform backend features with Python, FastAPI, PostgreSQL and Redis: token metering and file quota services tracking 300K+ users and 1M+ monthly AI requests for enterprise GenAI usage management.',
+        'Optimized low latency LLM and RAG request pipelines with async Python, Redis caching and connection pooling, cutting p95 latency by 35% across 50K+ daily requests.',
         'Developed Python and Airflow pipelines to ingest, validate and index 10K+ internal documents and data sources into EYQ retrieval workflows, reducing stale or missing data by 40%.',
         'Organized internal engineering resources (workflow guides, process documentation and compliance policies) into a structured, searchable knowledge base indexed for EYQ retrieval, so teams could find the approved process in one place.',
       ],
-      metric: '300K+ users · 1M+ AI requests/mo · −35% p95',
+      metric: '300K+ users · 1M+ AI requests/mo · 35% lower p95',
       tags: ['Python', 'FastAPI', 'PostgreSQL', 'Redis', 'Airflow', 'RAG'],
     },
     {
       company: 'Finbud AI', role: 'Software Engineering Intern',
-      date: 'May 2026 – Aug 2026', loc: 'Chicago, IL',
+      date: 'May 2026 to Aug 2026', loc: 'Chicago, IL',
       bullets: [
-        'Built scalable, low-latency backend services with FastAPI and Redis for a financial RAG assistant, supporting 1,200+ concurrent users at p95 latency under 300ms.',
+        'Built scalable, low latency backend services with FastAPI and Redis for a financial RAG assistant, supporting 1,200+ concurrent users at p95 latency under 300ms.',
         'Automated embedding generation and refresh workflows for 10K+ financial documents, improving retrieval consistency for multilingual financial queries.',
-        'Evaluated HuggingFace-based LLM and GenAI workflows across 500+ test prompts for reasoning quality, retrieval grounding and response consistency.',
+        'Evaluated HuggingFace based LLM and GenAI workflows across 500+ test prompts for reasoning quality, retrieval grounding and response consistency.',
       ],
       metric: '1,200+ concurrent users · p95 &lt; 300ms',
       tags: ['FastAPI', 'Redis', 'RAG', 'HuggingFace'],
     },
     {
       company: 'eSmart Solutions Agency', role: 'Software Engineering Intern',
-      date: 'Sep 2025 – Dec 2025', loc: 'Saint Paul, MN',
+      date: 'Sep 2025 to Dec 2025', loc: 'Saint Paul, MN',
       bullets: [
         'Implemented Prometheus/Grafana dashboards and structured logging to track pipeline health and failures, cutting debugging time by 40%.',
-        'Optimized XGBoost and LightGBM models for ML-driven content scoring, improving weekly content processing throughput by 3x.',
+        'Optimized XGBoost and LightGBM models for ML driven content scoring, improving weekly content processing throughput by 3x.',
       ],
-      metric: '3x throughput · −40% debugging time',
+      metric: '3x throughput · 40% less debugging time',
       tags: ['Prometheus', 'Grafana', 'XGBoost', 'LightGBM'],
     },
     {
       company: 'Commercial Bank', role: 'Software Engineer Intern · Security Platform Team',
-      date: 'Jan 2025 – May 2025', loc: 'Singapore',
+      date: 'Jan 2025 to May 2025', loc: 'Singapore',
       bullets: [
         'Built an automated CI/CD pipeline for the IAM Service with GitHub Actions and Docker Compose, reducing deploy rollback risk by 50% with integrated Semgrep security scans.',
         'Integrated Prometheus and Grafana with AWS CloudWatch to monitor global transaction service performance, cutting idle EC2 cost by $5,000/month.',
         'Implemented secure Java Spring Boot APIs with JWT authorization, input validation and rate limiting, reducing unauthorized request attempts by 45%.',
       ],
-      metric: '−50% rollback risk · −45% unauthorized requests',
+      metric: '50% less rollback risk · 45% fewer unauthorized requests',
       tags: ['Spring Boot', 'AWS', 'CI/CD', 'Security'],
     },
     {
       company: 'U2U Network', role: 'Software Engineer Intern · iOS &amp; Rust',
-      date: 'May 2024 – Aug 2024', loc: 'Remote',
+      date: 'May 2024 to Aug 2024', loc: 'Remote',
       bullets: [
         '<strong>iOS Platform:</strong> Built features for the U2DPN iOS app in Swift on top of a shared Rust layer, keeping core logic in Rust and the Swift layer thin, so the same logic could be tested once and reused across the app and backend.',
         '<strong>Release Quality:</strong> Helped take U2DPN from development to its App Store launch, working on the build, test and release steps that catch regressions before they reach users.',
         '<strong>Backend &amp; Streaming:</strong> Developed Rust services for transaction processing and Kafka event streams between the app and backend services, improving execution efficiency while keeping state deterministic and consistent.',
-        '<strong>Performance &amp; Reliability:</strong> Architected secure validation pipelines using cryptographic primitives and optimized algorithms to support scalable, low-latency throughput.',
-        '<strong>AI Tooling:</strong> Partnered with the SEO team to build an internal Slack AI chatbot that answers questions from the team\'s own documents with RAG, turning a recurring manual request into a self-serve tool.',
+        '<strong>Performance &amp; Reliability:</strong> Architected secure validation pipelines using cryptographic primitives and optimized algorithms to support scalable, low latency throughput.',
+        '<strong>AI Tooling:</strong> Partnered with the SEO team to build an internal Slack AI chatbot that answers questions from the team\'s own documents with RAG, turning a recurring manual request into a self serve tool.',
       ],
       metric: 'Shipped <a href="#projects">U2DPN</a> to the iOS App Store · Swift + shared Rust layer',
       tags: ['Swift', 'iOS', 'Rust', 'Kafka', 'CI/CD', 'Slack', 'RAG'],
@@ -268,7 +268,7 @@ window.PORTFOLIO = {
     {
       title: 'Teaching Assistant · Mathematics',
       org: 'Tutoring', date: '450+ sessions',
-      text: 'Tutored 450+ sessions across Calculus I–III, Discrete Mathematics, Probability, Statistics, Differential Equations and Linear Algebra.',
+      text: 'Tutored 450+ sessions across Calculus I to III, Discrete Mathematics, Probability, Statistics, Differential Equations and Linear Algebra.',
     },
   ],
 
@@ -282,6 +282,14 @@ window.PORTFOLIO = {
       metric: 'Production launch on the iOS App Store',
       tags: ['Swift', 'iOS', 'Rust', 'Kafka', 'Cryptography'],
       link: ['View on App Store', 'https://apps.apple.com/vn/app/u2dpn/id6478145991'],
+    },
+    ledgerline: {
+      path: '~/projects/ledgerline', title: 'Ledgerline',
+      sub: 'Payments · Backend · Java',
+      desc: 'A payments engine inspired by Stripe, built to stay correct when things fail. Requests can be repeated safely, a lost bank reply is resolved instead of guessed, and every cent is recorded in a double entry ledger. Shops get signed webhooks with retries. AI agents can pay too, within a spending limit, a single shop and an end date that the engine enforces even if the agent is tricked. It uses a fake bank and test cards, so no real money moves.',
+      metric: '3,195 payments with 3 forced crashes · 0 charged twice · 0 ledger differences from the bank',
+      tags: ['Java', 'PostgreSQL', 'Idempotency', 'Webhooks', 'MCP', 'HTTP 402', 'Docker'],
+      link: ['View on GitHub', 'https://github.com/luongthehoang200/ledgerline'],
     },
     bearcharts: {
       path: '~/projects/bearcharts', title: 'BearCharts',

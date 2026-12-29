@@ -2,7 +2,7 @@
 
 **Live:** https://luongthehoang200.github.io/Portfolio/
 
-UC Berkeley CS + Applied Math, looking for Summer 2027 software engineering internships.
+UC Berkeley CS + Applied Math, expected May 2028, looking for Summer 2027 software engineering internships.
 
 Visitors pick a track and the page rebuilds around it. Each track has its own link:
 
