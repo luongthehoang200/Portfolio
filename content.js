@@ -49,13 +49,13 @@ window.PORTFOLIO = {
         stats: [
           ['1K+', 'monthly AI requests metered at EY'],
           ['10K+', 'documents ingested and indexed for RAG'],
-          ['35%', 'lower RAG p95 latency across 50K+ daily requests'],
+          ['35%', 'lower RAG p95 latency across 500 daily requests'],
         ],
       },
       about: {
         title: 'From raw documents to grounded answers.',
         body: [
-          'At EY I built Python and Airflow pipelines that ingest, validate and index 10K+ internal documents into EYQ\'s retrieval workflows, organized the firm\'s internal resources (workflow guides and compliance policies) so they could be searched, and cut RAG p95 latency by 35% across 50K+ daily requests.',
+          'At EY I built Python and Airflow pipelines that ingest, validate and index 10K+ internal documents into EYQ\'s retrieval workflows, organized the firm\'s internal resources (workflow guides and compliance policies) so they could be searched, and cut RAG p95 latency by 35% across 500 daily requests.',
           'At Finbud AI I automated embedding refresh for 10K+ financial documents and evaluated LLM workflows across 500+ test prompts. At U2U Network I built a Slack AI chatbot with the SEO team, and at eSmart I tuned XGBoost and LightGBM models to triple scoring throughput. I write Python first and reach for Rust on hot data paths. Hugging Face tokenizers and Polars are written in Rust for a reason.',
         ],
         file: 'hoang.py',
@@ -204,7 +204,7 @@ window.PORTFOLIO = {
       featured: true,
       bullets: [
         'Engineered EYQ platform backend features with Python, FastAPI, PostgreSQL and Redis: token metering and file quota services tracking 300+ users and 1K+ monthly AI requests for enterprise GenAI usage management.',
-        'Optimized low latency LLM and RAG request pipelines with async Python, Redis caching and connection pooling, cutting p95 latency by 35% across 50K+ daily requests.',
+        'Optimized low latency LLM and RAG request pipelines with async Python, Redis caching and connection pooling, cutting p95 latency by 35% across 500 daily requests.',
         'Developed Python and Airflow pipelines to ingest, validate and index 10K+ internal documents and data sources into EYQ retrieval workflows, reducing stale or missing data by 40%.',
         'Organized internal engineering resources (workflow guides, process documentation and compliance policies) into a structured, searchable knowledge base indexed for EYQ retrieval, so teams could find the approved process in one place.',
       ],
